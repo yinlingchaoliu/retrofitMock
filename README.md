@@ -1,4 +1,5 @@
 
+
 #### 导航
 
 [1、retrofit-mock用法](https://www.jianshu.com/p/52df6aa67a5f)
@@ -40,11 +41,11 @@ var api = createMocker(service, retrofit)
 public interface Api {
 
     @MOCK(value = "appversion/update.json",enable = true)
-    @GET(Urls.UPDATE_INTERFACENAME)
+    @GET(UrlConstants.UPDATE_URL)
     Observable<BaseDataBean<IsUpdateBean>> getUpdateInfo();
 
     @MOCK(value = "https://www.baidu.com", enable = false)
-    @GET(Urls.UPDATE_INTERFACENAME)
+    @GET(UrlConstants.UPDATE_URL)
     Observable<BaseDataBean<IsUpdateBean>> getUpdateInfo2();
 }
 ```
